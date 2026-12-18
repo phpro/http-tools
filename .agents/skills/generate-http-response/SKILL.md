@@ -1,6 +1,7 @@
 ---
 name: generate-http-response
 description: Use when turning a decoded API payload into a typed value object for a phpro/http-tools integration — writing a response model, parsing JSON into objects, handling optional/nullable/unknown fields, mapping status strings to enums, or validating that an API returned what it promised. Triggers on "parse this response", "response model", "map the JSON to objects", "handle a missing field".
+kind: generator
 ---
 
 # Generate an HTTP response model
