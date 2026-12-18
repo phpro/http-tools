@@ -1,6 +1,7 @@
 ---
 name: generate-http-request-handler
 description: Use when writing the class that executes one API call in a phpro/http-tools integration — a request handler taking a TransportInterface and returning a typed response model — or when deciding where API error handling, retries and exception translation belong. Triggers on "add a request handler", "call the API from my service", "where do I catch HTTP errors", "translate API errors to domain exceptions".
+kind: generator
 ---
 
 # Generate an HTTP request handler

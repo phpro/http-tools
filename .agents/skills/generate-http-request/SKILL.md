@@ -1,6 +1,7 @@
 ---
 name: generate-http-request
 description: Use when writing or reviewing a phpro/http-tools request model — a class implementing Phpro\HttpTools\Request\RequestInterface — including choosing the URI template, mapping query/path parameters, shaping the request body, or deciding the BodyType generic. Triggers on "add a request model", "how do I pass query parameters", "POST body for this endpoint".
+kind: generator
 ---
 
 # Generate an HTTP request model

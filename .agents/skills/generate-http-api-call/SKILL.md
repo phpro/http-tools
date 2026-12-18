@@ -1,6 +1,7 @@
 ---
 name: generate-http-api-call
 description: Use when integrating a new third-party HTTP/REST/JSON API endpoint with phpro/http-tools — "add a call to endpoint X", "consume the /orders API", "wire up this API in our app" — and you need the whole slice (request model, response model, request handler, transport wiring, tests) rather than a single file.
+kind: generator
 ---
 
 # Generate an HTTP API call
